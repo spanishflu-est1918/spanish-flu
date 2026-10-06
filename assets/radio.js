@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════
-// SPANISH FLU RADIO - WinBox Floating Player
+// RADIO - WinBox Floating Player
 // ══════════════════════════════════════════════════════════════
 
 (function() {

@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   SPANISH FLU - Core Styles
+   Core Styles
    ══════════════════════════════════════════════════════════════ */
 
 @keyframes blink {
@@ -635,3 +635,16 @@ h1 {
   letter-spacing: 4px;
   margin-top: 10px;
 }
+
+/* ── Coming soon ── */
+#container { display: flex; align-items: center; justify-content: center; }
+.soon-wrap { width: 100%; }
+h1.soon {
+  font-size: clamp(56px, 13vw, 112px);
+  line-height: 1.02;
+  letter-spacing: 0.18em;
+  margin: 0 0 40px 0.18em;
+  text-shadow: 0 0 24px rgba(180, 100, 30, 0.45);
+}
+.soon-wrap .nav a { display: inline-block; font-size: 18px !important; letter-spacing: 8px !important; padding: 12px 26px 12px 34px; border: 1px solid var(--amber); color: var(--amber) !important; text-decoration: none; }
+.soon-wrap .nav a:hover { background: var(--amber); color: var(--void) !important; }
