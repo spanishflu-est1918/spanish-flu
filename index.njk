@@ -19,3 +19,24 @@ layout: base.njk
     <a href="#" onclick="window.spawnRadio(); return false;">Radio</a>
   </div>
 </div>
+
+<script>
+  // Open the radio on arrival. Browsers block sound until the visitor interacts,
+  // so if autoplay is refused, the first click or key press anywhere starts it.
+  window.addEventListener('load', function () {
+    window.spawnRadio();
+    var audio = document.getElementById('radio-audio');
+    if (!audio) return;
+    audio.play().catch(function () {
+      var start = function (e) {
+        // The player's own button toggles playback itself; don't double it.
+        if (e.target.closest && e.target.closest('.winbox')) return;
+        audio.play().catch(function () {});
+        document.removeEventListener('pointerdown', start);
+        document.removeEventListener('keydown', start);
+      };
+      document.addEventListener('pointerdown', start);
+      document.addEventListener('keydown', start);
+    });
+  });
+</script>
