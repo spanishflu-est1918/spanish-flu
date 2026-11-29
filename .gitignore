@@ -4,3 +4,4 @@ AGENT-SPEC.md
 node_modules
 _site
 .cache
+.claude/settings.local.json
